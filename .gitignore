@@ -1,0 +1,5 @@
+# Certificados de desarrollo (no subir a git)
+backend/certs/*.pem
+backend/certs/*.key
+backend/certs/*.crt
+!backend/certs/.gitkeep
